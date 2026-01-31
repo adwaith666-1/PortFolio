@@ -1,0 +1,37 @@
+.contact__card {
+  padding: 2rem;
+  text-align: center;
+}
+
+.contact__text {
+  margin: 0 0 1.5rem;
+  color: var(--text-muted);
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact__links {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.contact__link {
+  padding: 0.6rem 1.25rem;
+  border-radius: 10px;
+  font-weight: 500;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text) !important;
+  transition: background 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.25s;
+}
+.contact__link:hover {
+  background: var(--accent-dim);
+  border-color: rgba(0, 212, 170, 0.3);
+  color: var(--accent) !important;
+  box-shadow:
+    0 0 20px rgba(0, 212, 170, 0.3),
+    0 0 40px rgba(0, 212, 170, 0.15);
+}

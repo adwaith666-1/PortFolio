@@ -1,0 +1,39 @@
+.projects__list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.projects__card {
+  padding: 2rem;
+}
+
+.projects__name {
+  color: var(--accent);
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.projects__bullets {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+  line-height: 1.75;
+  font-size: 0.95rem;
+}
+.projects__bullets li {
+  margin-bottom: 0.5rem;
+}
+.projects__bullets li:last-child {
+  margin-bottom: 0;
+}
+
+.projects__stack {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.projects__stack-label {
+  color: var(--text);
+  font-weight: 500;
+}

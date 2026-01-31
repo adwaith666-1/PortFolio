@@ -1,0 +1,76 @@
+.bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Fading glow – accent color */
+.bg__glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 100% 80% at 50% 30%,
+    rgba(0, 212, 170, 0.12) 0%,
+    rgba(0, 212, 170, 0.05) 35%,
+    rgba(0, 212, 170, 0.02) 55%,
+    transparent 75%
+  );
+}
+
+/* Subtle dot grid */
+.bg__grid {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(
+    circle at center,
+    rgba(255, 255, 255, 0.04) 1px,
+    transparent 1px
+  );
+  background-size: 32px 32px;
+  mask-image: radial-gradient(
+    ellipse 80% 80% at 50% 50%,
+    black 20%,
+    transparent 70%
+  );
+  -webkit-mask-image: radial-gradient(
+    ellipse 80% 80% at 50% 50%,
+    black 20%,
+    transparent 70%
+  );
+}
+
+/* Soft gradient blobs */
+.bg__blur {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  -webkit-filter: blur(80px);
+  opacity: 0.35;
+}
+
+.bg__blur--1 {
+  width: min(60vw, 400px);
+  height: min(60vw, 400px);
+  background: rgba(0, 212, 170, 0.12);
+  top: -10%;
+  right: -5%;
+}
+
+.bg__blur--2 {
+  width: min(50vw, 320px);
+  height: min(50vw, 320px);
+  background: rgba(0, 212, 170, 0.08);
+  bottom: 10%;
+  left: -10%;
+}
+
+.bg__blur--3 {
+  width: min(40vw, 280px);
+  height: min(40vw, 280px);
+  background: rgba(255, 255, 255, 0.03);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
